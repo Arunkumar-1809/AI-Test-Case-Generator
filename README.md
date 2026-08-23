@@ -98,20 +98,4 @@ ai-test-case-generator/
 6. You'll get a public URL like `https://your-app-name.streamlit.app`
    — test it the same way you tested it locally.
 
-## 4. Add it to your portfolio
 
-- Put the GitHub repo link and the live Streamlit URL on your resume
-  and LinkedIn under this project.
-- Suggested one-liner: "Built an AI-powered test case generator using
-  the Gemini API and Streamlit — takes a plain-English requirement and
-  produces structured positive/negative/edge test cases, exportable to
-  CSV/Excel."
-
-## Notes for interviews
-
-- Demonstrates: prompt engineering for structured JSON output, LLM API
-  integration, error handling around model responses, and a usable QA
-  tool (not just a script).
-- The API call is isolated in `utils/gemini_client.py` behind a single
-  `generate_test_cases()` function — swapping to a different provider
-  (Claude, OpenAI) later would only mean rewriting that one file.
