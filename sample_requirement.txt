@@ -1,0 +1,15 @@
+As a member services representative, I need to update a health plan
+member's communication preference (Email, SMS, or Postal Mail) so that
+future outbound notifications (claim status updates, plan renewal
+reminders, ID card reissues) are sent through the member's chosen
+channel.
+
+Rules:
+- A member must have at least one valid contact method on file for the
+  channel they select (e.g., a valid email address to choose Email).
+- If the member has an active opt-out on file for a channel (e.g.
+  regulatory SMS opt-out), that channel cannot be selected.
+- Changing the preference should take effect within 24 hours and should
+  not affect notifications already queued for delivery.
+- The system must log the old and new preference, the user who made the
+  change, and a timestamp, for audit purposes.
